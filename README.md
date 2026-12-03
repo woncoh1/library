@@ -13,6 +13,7 @@
 - [Mathematics and Computation](https://www.math.ias.edu/avi/book)
 - [The Composable Codex (Voltron Data)](https://the-composable-codex.netlify.app/)
 - [Book of Models (Models Demystified)](https://m-clark.github.io/book-of-models/)
+- [Tensor Logic (Pedro Domingos, 2025](https://tensor-logic.org/)
 
 ## Website
 
