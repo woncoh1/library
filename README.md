@@ -15,6 +15,8 @@
 - [Book of Models (Models Demystified)](https://m-clark.github.io/book-of-models/)
 - [Tensor Logic (Pedro Domingos, 2025](https://tensor-logic.org/)
 - [Bioelectricity](https://bioelectricity.net/)
+- [Destroy All Software](https://www.destroyallsoftware.com/)
+- [DigitalOcean](https://www.digitalocean.com/)
 
 ## Website
 
